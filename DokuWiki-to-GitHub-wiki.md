@@ -9,6 +9,7 @@ Why migrate from the self-hosted DokuWiki to a GitHub wiki?
 * Markdown (the GitHub wiki markup language) is more ubiquitous and useful than the DokuWiki markup.
 * Non-reliance on UNH IT resources and infrastructure (public GitHub repos/wikis are free).
   * Less maintenance.
+  * GitHub is better at defending against spam, fake accounts, etc.
 * No separate wiki account required (only a GitHub account).
 
 
