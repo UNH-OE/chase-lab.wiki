@@ -1,1 +1,1 @@
-See the [wave & tow tank CAD library](https://github.com/UNH-OE/wave-tow-tank/CAD).
+See the [wave & tow tank CAD library](https://github.com/UNH-OE/wave-tow-tank/wiki/CAD).
