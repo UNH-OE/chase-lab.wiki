@@ -13,6 +13,7 @@ or HTML:
 
 ## Uploading to GitHub
 
-An image can be uploaded to GitHub by:
+To upload an image to GitHub:
+
 1. Create an issue in the issue tracker, e.g., "Add images to home page of wiki."
 2. Drag and drop or copy/paste the image into the issue reporting text field. The image will automatically be uploaded and  Markdown syntax will appear in the text box. Copy/paste this into the wiki text editor.
