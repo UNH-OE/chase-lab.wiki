@@ -1,3 +1,3 @@
 <img src="https://cloud.githubusercontent.com/assets/4604869/11913851/ff6e5d44-a63f-11e5-84ea-86bfddf84d73.jpg" align="right">
 
-Welcome to the UNH Chase OE lab wiki!
+Welcome to the UNH Chase OE Lab Wiki, a wiki for the Jere A. Chase Ocean Engineering Lab, a facility shared by several departments/organizations within UNH—Ocean Engineering, CCOM, Earth Sciences, Mechanical Engineering, and more. This site is meant to be a hub for sharing information, collaborating on documentation, and discussing issues within the lab.
