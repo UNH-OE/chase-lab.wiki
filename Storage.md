@@ -1,1 +1,1 @@
-Currently there is no official lab storage policy. See [#3](https://github.com/UNH-OE/chase-lab/issues/3) for some ideas.
+Currently there is no official lab storage policy. See [#3](https://github.com/UNH-OE/chase-lab/issues/3) for some ideas/discussion.
